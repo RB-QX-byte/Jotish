@@ -108,8 +108,10 @@ const List = () => {
                                     <tr className="bg-zinc-900/80 border-b border-zinc-800/50">
                                         <th className="font-medium text-zinc-400 p-4">#</th>
                                         <th className="font-medium text-zinc-400 p-4">Name</th>
+                                        <th className="font-medium text-zinc-400 p-4 hidden md:table-cell">Position</th>
                                         <th className="font-medium text-zinc-400 p-4">Salary</th>
                                         <th className="font-medium text-zinc-400 p-4">City</th>
+                                        <th className="font-medium text-zinc-400 p-4 hidden lg:table-cell">Start Date</th>
                                         <th className="font-medium text-zinc-400 p-4 text-right">Action</th>
                                     </tr>
                                 </thead>
@@ -145,6 +147,9 @@ const List = () => {
                                                         </span>
                                                     </div>
                                                 </td>
+                                                <td className="p-4 text-zinc-400 text-sm hidden md:table-cell">
+                                                    {item.position || '—'}
+                                                </td>
                                                 <td className="p-4">
                                                     <span className="flex items-center gap-1.5 text-emerald-400 font-medium">
                                                         <Wallet className="w-3.5 h-3.5" />
@@ -156,6 +161,9 @@ const List = () => {
                                                         <Building2 className="w-3.5 h-3.5 text-blue-400" />
                                                         {item.city || '—'}
                                                     </span>
+                                                </td>
+                                                <td className="p-4 text-zinc-500 text-sm hidden lg:table-cell">
+                                                    {item.start_date || '—'}
                                                 </td>
                                                 <td className="p-4 text-right">
                                                     <span className="text-xs text-indigo-400 border border-indigo-500/30 px-3 py-1 rounded-full bg-indigo-500/5 hover:bg-indigo-500/20 transition-colors">

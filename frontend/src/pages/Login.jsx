@@ -30,8 +30,7 @@ const Login = () => {
         e.preventDefault();
         setError('');
 
-        if ((username === 'testuser' && password === 'Test123') ||
-            (username === 'test' && password === '123456')) {
+        if (username === 'testuser' && password === 'Test123') {
             // Set auth flag before navigating so ProtectedRoute lets us through
             sessionStorage.setItem('isLoggedIn', 'true');
             navigate('/list');
